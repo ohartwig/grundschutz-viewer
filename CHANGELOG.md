@@ -1,3 +1,19 @@
+## [0.3.31](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.30...v0.3.31) (2026-11-30)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update code-signing docker tag to v1.4.308
+* **deps:** update code-signing docker tag to v1.4.299
+* **deps:** update code-signing docker tag to v1.4.288
+* **deps:** update code-signing docker tag to v1.4.276
+* **deps:** update code-signing docker tag to v1.4.267
+* **deps:** update code-signing docker tag to v1.4.255
+* **deps:** update code-signing docker tag to v1.4.246
+
+### :repeat: Chores
+
+* **deps:** update lefthook hook images
+
 ## [0.3.30](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.29...v0.3.30) (2026-11-23)
 
 ### :repeat: Continuous Integrations
