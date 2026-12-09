@@ -1,3 +1,24 @@
+## [0.3.34](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.33...v0.3.34) (2026-12-09)
+
+### :bug: Fixes
+
+* **deps:** update dependency golang to v1.27.5
+
+### :repeat: Continuous Integrations
+
+* **deps:** update code-signing docker tag to v1.5.12
+* **deps:** update code-signing docker tag to v1.5.11
+* **deps:** update code-signing docker tag to v1.5.10
+* **deps:** update code-signing docker tag to v1.5.9
+* **deps:** update code-signing docker tag to v1.5.8
+* **deps:** update code-signing docker tag to v1.5.7
+* **deps:** update code-signing docker tag to v1.5.5
+* **deps:** update code-signing docker tag to v1.4.319
+
+### :repeat: Chores
+
+* **deps:** update dependency franken-php/ci to v3.4.18-8.5
+
 ## [0.3.33](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.31...v0.3.33) (2026-12-09)
 
 ### :repeat: Continuous Integrations
