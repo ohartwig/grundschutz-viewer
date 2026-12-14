@@ -1,3 +1,9 @@
+## [0.3.39](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.38...v0.3.39) (2026-12-14)
+
+### :bug: Fixes
+
+* **ci:** sign SHA256SUMS with sign-artifact@4, which reads P-384 back
+
 ## [0.3.38](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.31...v0.3.38) (2026-12-14)
 
 ### :bug: Fixes
