@@ -1,3 +1,15 @@
+## [0.3.40](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.39...v0.3.40) (2026-12-16)
+
+### :repeat: Continuous Integrations
+
+* GitHub tokens for mirror and release from OpenBao
+* **deps:** update code-signing docker tag to v1.5.23
+* **deps:** update code-signing docker tag to v1.5.21
+
+### :repeat: Chores
+
+* **ci:** release tokens from OpenBao
+
 ## [0.3.39](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.38...v0.3.39) (2026-12-14)
 
 ### :bug: Fixes
