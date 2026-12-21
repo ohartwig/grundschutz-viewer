@@ -1,3 +1,9 @@
+## [0.3.42](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.41...v0.3.42) (2026-12-21)
+
+### :repeat: Chores
+
+* **deps:** update dependency franken-php/ci to v3.4.145-8.5
+
 ## [0.3.41](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.40...v0.3.41) (2026-12-21)
 
 ### :repeat: Continuous Integrations
