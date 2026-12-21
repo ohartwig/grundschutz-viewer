@@ -1,3 +1,14 @@
+## [0.3.41](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.40...v0.3.41) (2026-12-21)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update code-signing docker tag to v1.5.28
+* **deps:** update code-signing docker tag to v1.5.26
+
+### :repeat: Chores
+
+* **deps:** update dependency franken-php/ci to v3.4.143-8.5
+
 ## [0.3.40](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.39...v0.3.40) (2026-12-16)
 
 ### :repeat: Continuous Integrations
