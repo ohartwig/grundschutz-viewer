@@ -1,3 +1,15 @@
+## [0.3.43](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.42...v0.3.43) (2026-12-28)
+
+### :repeat: Continuous Integrations
+
+* **deps:** update code-signing docker tag to v1.5.35
+* **deps:** update code-signing docker tag to v1.5.33
+* **deps:** update code-signing docker tag to v1.5.30
+
+### :repeat: Chores
+
+* **deps:** update lefthook hook images
+
 ## [0.3.42](https://github.com/ohartwig/grundschutz-viewer/compare/v0.3.41...v0.3.42) (2026-12-21)
 
 ### :repeat: Chores
